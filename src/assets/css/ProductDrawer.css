@@ -1,0 +1,62 @@
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 2000;
+}
+
+.drawer {
+  width: 400px;
+  background: white;
+  padding: 25px;
+  height: 100%;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  float: right;
+  cursor: pointer;
+}
+
+.drawer-img {
+  width: 100%;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.drawer-price {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.add-cart-btn {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.view-link {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}

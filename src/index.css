@@ -1,0 +1,14 @@
+html, body, #root {
+  height: 100%;
+  overflow-x: hidden;
+}
+*{
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+footer{
+    background-color:  #ddeedd;
+}
+.navbar{
+    background-color:  #ddeedd;
+}

@@ -1,0 +1,45 @@
+/* Main Wrapper */
+.plp-wrapper {
+  padding: 20px;
+}
+
+/* Layout */
+.plp-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Product Grid */
+.product-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .plp-container {
+    flex-direction: column;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* Mobile Filter Button */
+.mobile-filter-btn {
+  margin-bottom: 15px;
+}
